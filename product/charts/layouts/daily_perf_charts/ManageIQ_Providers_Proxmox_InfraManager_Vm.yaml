@@ -1,0 +1,72 @@
+# Proxmox VM Daily Performance Chart Layouts
+---
+- :title: CPU (%)
+  :type: Area
+  :columns:
+  - cpu_usage_rate_average
+  :legends:
+  - CPU Usage
+  :max_value: 400.4
+  :decimals: 2
+  :applies_to_method: cpu_percent_available?
+
+- :title: Memory (MB)
+  :type: Area
+  :columns:
+  - derived_memory_used
+  - derived_memory_available
+  :legends:
+  - Used Memory
+  - Available Memory
+  :applies_to_method: memory_mb_available?
+
+- :title: Disk I/O (KBps)
+  :type: Area
+  :columns:
+  - disk_read_usage_rate_average
+  - disk_write_usage_rate_average
+  :legends:
+  - Disk Read
+  - Disk Write
+
+- :title: Network Traffic (KBps)
+  :type: Area
+  :columns:
+  - net_in_usage_rate_average
+  - net_out_usage_rate_average
+  :legends:
+  - Network In
+  - Network Out
+
+- :title: CPU Pressure Stall (%)
+  :type: Area
+  :columns:
+  - cpu_pressure_some_average
+  - cpu_pressure_full_average
+  :legends:
+  - Some
+  - Full
+  :max_value: 100.4
+  :decimals: 2
+
+- :title: Memory Pressure Stall (%)
+  :type: Area
+  :columns:
+  - memory_pressure_some_average
+  - memory_pressure_full_average
+  :legends:
+  - Some
+  - Full
+  :max_value: 100.4
+  :decimals: 2
+
+- :title: I/O Pressure Stall (%)
+  :type: Area
+  :columns:
+  - io_pressure_some_average
+  - io_pressure_full_average
+  :legends:
+  - Some
+  - Full
+  :max_value: 100.4
+  :decimals: 2
