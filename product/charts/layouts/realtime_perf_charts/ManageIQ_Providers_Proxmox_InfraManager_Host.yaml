@@ -20,21 +20,17 @@
   :type: Area
   :columns:
   - derived_memory_used
-  - memory_available_average
   - derived_memory_available
   :legends:
   - Used Memory
-  - Available Memory
   - Derived Memory Available
 
 - :title: Network Traffic (KBps)
   :type: Area
   :columns:
-  - net_in_usage_rate_average
-  - net_out_usage_rate_average
+  - net_usage_rate_average
   :legends:
-  - Network In
-  - Network Out
+  - Network Usage
 
 - :title: CPU Pressure Stall (%)
   :type: Area
@@ -67,28 +63,9 @@
   :max_value: 100
   :decimals: 2
 
-- :title: Server Load
-  :type: Area
-  :columns:
-  - sys_load_average
-  :legends:
-  - Load Average
-  :decimals: 2
-
 - :title: Swap Usage (MB)
   :type: Area
   :columns:
   - mem_swapped_absolute_average
-  - mem_swaptotal_absolute_average
   :legends:
   - Swap Used
-  - Swap Total
-
-- :title: CPU I/O Wait (%)
-  :type: Area
-  :columns:
-  - cpu_iowait_rate_average
-  :legends:
-  - I/O Wait
-  :max_value: 100
-  :decimals: 2

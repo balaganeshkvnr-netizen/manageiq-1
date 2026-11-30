@@ -74,21 +74,13 @@ cols:
 - derived_storage_mem_unregistered
 - derived_storage_mem_unmanaged
 - mem_usage_absolute_average
-- net_in_usage_rate_average
-- net_out_usage_rate_average
-- disk_read_usage_rate_average
-- disk_write_usage_rate_average
 - cpu_pressure_some_average
 - memory_pressure_some_average
 - io_pressure_some_average
 - cpu_pressure_full_average
 - memory_pressure_full_average
 - io_pressure_full_average
-- sys_load_average
-- memory_available_average
 - mem_swapped_absolute_average
-- mem_swaptotal_absolute_average
-- cpu_iowait_rate_average
 - assoc_ids
 
 # Included tables (joined, has_one, has_many) and columns
@@ -163,21 +155,13 @@ col_order:
 - resource.derived_memory_used_high_over_time_period
 - resource.derived_memory_used_low_over_time_period
 - mem_usage_absolute_average
-- net_in_usage_rate_average
-- net_out_usage_rate_average
-- disk_read_usage_rate_average
-- disk_write_usage_rate_average
 - cpu_pressure_some_average
 - memory_pressure_some_average
 - io_pressure_some_average
 - cpu_pressure_full_average
 - memory_pressure_full_average
 - io_pressure_full_average
-- sys_load_average
-- memory_available_average
 - mem_swapped_absolute_average
-- mem_swaptotal_absolute_average
-- cpu_iowait_rate_average
 - assoc_ids
 
 # Column titles, in order
@@ -242,22 +226,14 @@ headers:
 - Low % Oper Range
 - High Oper Range
 - Low Oper Range
-- Avg Memory Usage (%)
-- Avg Disk Read (KB/s)
-- Avg Disk Write (KB/s)
-- Avg Network In (KB/s)
-- Avg Network Out (KB/s)
+- Avg Memory Usage (MB)
 - Avg CPU PSI Some (%)
 - Avg CPU PSI Full (%)
 - Avg Memory PSI Some (%)
 - Avg Memory PSI Full (%)
 - Avg I/O PSI Some (%)
 - Avg I/O PSI Full (%)
-- Avg Load
-- Avg Available Memory (MB)
 - Avg Swap Used (MB)
-- Avg Swap Total (MB)
-- Avg CPU I/O Wait (%)
 - Associated Record IDs
 
 # Condition expression for search filtering

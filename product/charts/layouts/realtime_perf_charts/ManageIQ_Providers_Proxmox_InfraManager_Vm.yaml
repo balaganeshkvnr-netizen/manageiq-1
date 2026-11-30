@@ -23,20 +23,16 @@
 - :title: Disk I/O (KBps)
   :type: Area
   :columns:
-  - disk_read_usage_rate_average
-  - disk_write_usage_rate_average
+  - disk_usage_rate_average
   :legends:
-  - Disk Read
-  - Disk Write
+  - Disk Usage
 
 - :title: Network Traffic (KBps)
   :type: Area
   :columns:
-  - net_in_usage_rate_average
-  - net_out_usage_rate_average
+  - net_usage_rate_average
   :legends:
-  - Network In
-  - Network Out
+  - Network Usage
 
 - :title: CPU Pressure Stall (%)
   :type: Area
